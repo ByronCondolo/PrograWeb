@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/pageFunction.js"></script>
+    </head>
+    <body>
+        <header></header>
+        <nav></nav>
+        <div class="container">
+            <section>
+                <div class="card">
+                    <img src="../resources/images.jpg"
+                        alt="No se pudo cargar la imagen">
+                </div>
+                <div class="formulario">
+                    <form action="#">
+                        <div class="Titulo">Pago Rapido</div>
+
+                        <div class="card">
+
+                            <label for="id_name">Nombre Tarjeta</label>
+                            <p id="error_nombreTarjeta" class="error">*</p>
+                        </div>
+                        <input type="text" id="id_name" placeholder="Titular">
+
+                        <div class="card">
+
+                            <label for="id_number">Numero de tarjeta</label>
+                            <p class="error">*</p>
+
+                        </div>
+
+                        <input type="number" id="id_number"
+                            placeholder="xxxxxxxxxxxx">
+
+                        <div class="rows">
+                            <div class="card">
+                                <label for="id_date">Fecha Caducidad</label>
+                                <p class="error">*</p>
+                            </div>
+                            <div class="card">
+                                <label for="id_cvv">CVV</label>
+                                <p class="error">*</p>
+                            </div>
+
+                            <input type="date" id="id_date"
+                                placeholder="dd/mm/yy">
+                            <input type="password" id="id_cvv"
+                                placeholder="xxx">
+
+                        </div>
+
+                        <div class="tipecard">
+                            <div class="card">
+                                <label for="id_TipeCard" class="tipecard">Tipo
+                                    de tarjeta</label>
+                                <p class="error">*</p>
+                            </div>
+
+                            <input type="text" id="id_TipeCard"
+                                placeholder="Tarjeta de Credito">
+
+                        </div>
+
+                        <div class="envio">
+                            <button onclick="validar()"> Enviar</button>
+                        </div>
+                        <div class="msg_error" id="id_msg_error">
+                            Error Campo Vacio
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </div>
+
+        <footer></footer>
+    </body>
+</html>
